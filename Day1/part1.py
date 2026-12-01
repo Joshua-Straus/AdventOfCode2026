@@ -1,6 +1,3 @@
-#we need to find the top 3 most common ids and we need to multiply them
-#we could use a heap
-#we could use a dictionary
 counts = {}
 with open('input.txt', encoding='UTF-8') as file:
     for line in file:
